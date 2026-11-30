@@ -14,7 +14,7 @@
 
 ### Overview
 
-**Verity Protocol** is building open-source digital provenance infrastructure designed to verify the origin and integrity of digital captures at the moment of creation, operating under a strict **Zero Data Retention (ZDR)** model.
+**Verity Protocol** is building open-source digital provenance infrastructure designed to verify the integrity and attribution of digital files at the time of attestation, operating under a strict **Zero Data Retention (ZDR)** model.
 
 > **Development Notice:** This organization and its repositories are currently under active early-stage development. Public specifications, SDKs, and reference implementations are being progressively structured and will be published as milestones are validated.
 
@@ -24,7 +24,7 @@
 
 | Pillar | Description |
 | :--- | :--- |
-| **Origin Verification** | Cryptographic attestation of digital files at the exact moment of capture. |
+| **Origin Verification** | Verity provides cryptographic integrity and attribution of digital files at the time of attestation. |
 | **Zero Data Retention** | Verification workflows designed without storing, indexing, or exposing original user media. |
 | **Verifiable Integrity** | Tamper-evident validation mechanisms to prove authenticity across distribution channels. |
 
