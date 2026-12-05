@@ -35,5 +35,5 @@
 * **Organization:** [github.com/VerityProtocol-01](https://github.com/VerityProtocol-01)
 * **LinkedIn:** [linkedin.com/company/verity-protocol](https://linkedin.com/company/verity-protocol)
 * **Contact:** verityprotocol@gmail.com
-* **Web site:** [verityprotocol@gmail.com](https://verityprotocol26.github.io/PaginaWebVerity/)
+* **Web site:** [https://verityprotocol26.github.io/PaginaWebVerity/](https://verityprotocol26.github.io/PaginaWebVerity/)
 
